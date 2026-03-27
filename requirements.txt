@@ -1,0 +1,7 @@
+langchain-mcp-adapters
+langchain
+langchain-community
+langchain-groq
+langchain-ollama
+
+
